@@ -1,7 +1,8 @@
 #### Table of Contents
 
 - [Home](Home)
-- [Architecture](Architecture)
-- [Deployment Guide](Deployment-Guide)
-- [Product Roadmap](Product-Roadmap)
 - [User Guide](User-Guide)
+- Hosted service
+- [Deployment Guide](Deployment-Guide)
+- [Architecture](Architecture)
+- [Product Roadmap](Product-Roadmap)
