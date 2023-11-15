@@ -7,7 +7,7 @@ The [Common Document Generation Service](https://cdogs.nrs.gov.bc.ca/) is an API
 - [User Guide](User-Guide)
 	- API structure
 	- How to create templates
-- Hosted service
+- [Hosted service](Hosted-Service)
 	- Onboarding onto the hosted service
 - [Deployment Guide](Deployment-Guide)
 	- Customize your own CDOGS install to suit your needs

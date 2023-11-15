@@ -1,10 +1,9 @@
 # Deployment Guide
 
-If you are looking to use CDOGS, there are a few ways to do it:
+If you are looking to run CDOGS yourself, there are a few ways to do it:
 
-1. [Hosted API Access through GETOK](https://bcgov.github.io/common-service-showcase/services/cdogs.html)
-2. [Docker Image deployment](#docker)
-3. [Local Machine Node deployment](#local-machine)
+1. [Docker Image deployment](#docker)
+2. [Local Machine Node deployment](#local-machine)
 
 For more general details, visit the [Common Services Showcase](https://bcgov.github.io/common-service-showcase/services/cdogs.html) page.
 
