@@ -1,3 +1,12 @@
+## OpenAPI specification
+
+This API is defined and described in OpenAPI 3.0 specification.
+
+When the API is running, you should be able to view the specification through ReDoc at <http://localhost:3000/api/v2/docs> (assuming you are running this microservice locally).
+
+The hosted CDOGS API can usually be found at https://cdogs.api.gov.bc.ca/api/v2/docs.
+
+
 ## Quick User Guide
 
 The `/template/render` endpoint request body is composed of 3 main parts.
