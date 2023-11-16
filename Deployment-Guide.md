@@ -47,8 +47,8 @@ The following variables alter CDOGS authentication behavior. By default, if `KC_
 | `clientSecret` | `KC_CLIENTSECRET` |  | Keycloak client secret for CDOGS |
 | `enabled` | `KC_ENABLED` |  | Whether to run CDOGS in unauthenticated or Keycloak protected mode |
 | `publicKey` | `KC_PUBLICKEY` | | If specified, verify all incoming JWT signatures off of the provided public key |
-| `realm` | `KC_REALM` | `jbd6rnxw` | Keycloak realm for CDOGS |
-| `serverUrl` | `KC_SERVERURL` | `https://dev.oidc.gov.bc.ca/auth` | Keycloak server url for CDOGS authentication |
+| `realm` | `KC_REALM` | | Keycloak realm for CDOGS |
+| `serverUrl` | `KC_SERVERURL` | | Keycloak server url for CDOGS authentication |
 
 ### Server Variables
 
@@ -62,7 +62,7 @@ The following variables alter the general Express application behavior. For most
 | `morganFormat` | `SERVER_MORGANFORMAT` | `dev` | The morgan format to log http level requests in. Options: `dev` and `combined` |
 | `port` | `SERVER_PORT` | `3000` | The port that CDOGS application will bind to |
 
-## Quick Start
+## Running CDOGS
 
 The following sections provide you a quick way to get CDOGS set up and running.
 
@@ -92,7 +92,7 @@ For more dedicated deployments of CDOGS in a Docker environment, make sure to co
 
 ### Local Machine
 
-This section assumes you have a recent version of Node.js (12.x or higher) and LibreOffice™ (6.3.4.x or higher) installed. Make sure to have an understanding of what environment variables are passed into the application before proceeding.
+This section assumes you have a recent version of Node.js (14.x or higher) and LibreOffice™ (6.3.4.x or higher) installed. Make sure to have an understanding of what environment variables are passed into the application before proceeding.
 
 #### Configuration
 
