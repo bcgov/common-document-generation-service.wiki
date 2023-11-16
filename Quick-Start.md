@@ -21,7 +21,7 @@ To create a document from a template, call [`POST /template/render`](https://cdo
 }
 ```
 
-**Template content:**
+**Template content (unencoded):**
 ```
 Hello {d.firstName} {d.lastName}!
 ```
@@ -44,7 +44,7 @@ The response header will contain a `X-Template-Hash` string; this is the UUID th
 
 To use that template, call [`POST /template/{uuid}/render`](https://cdogs.api.gov.bc.ca/api/v2/docs#tag/Template/operation/renderReportFromTemplate) with your `data` and `options` as a JSON body. 
 
-An additional property, `formatters`, is available if you want to dynamically manipulate your data):
+An additional property, `formatters`, is available if you want to dynamically manipulate your data:
 ```json
 {
   "data": {
