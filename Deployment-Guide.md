@@ -1,10 +1,9 @@
 # Deployment Guide
 
-If you are looking to use CDOGS, there are a few ways to do it:
+If you are looking to run CDOGS yourself, there are a few ways to do it:
 
-1. [Hosted API Access through GETOK](https://bcgov.github.io/common-service-showcase/services/cdogs.html)
-2. [Docker Image deployment](#docker)
-3. [Local Machine Node deployment](#local-machine)
+1. [Docker Image deployment](#docker)
+2. [Local Machine Node deployment](#local-machine)
 
 For more general details, visit the [Common Services Showcase](https://bcgov.github.io/common-service-showcase/services/cdogs.html) page.
 
@@ -12,7 +11,6 @@ As of CDOGS v2.3.0, Keycloak authentication is now toggleable depending on your 
 
 ## Table of Contents
 
-- [OpenAPI Specification](#openapi-specification)
 - [Environment Variables](#environment-variables)
   - [Carbone Variables](#carbone-variables)
   - [Keycloak Variables](#keycloak-variables)
@@ -20,16 +18,6 @@ As of CDOGS v2.3.0, Keycloak authentication is now toggleable depending on your 
 - [Quick Start](#quick-start)
   - [Docker](#docker)
   - [Local Machine](#local-machine)
-
-## OpenAPI Specification
-
-This API is defined and described in OpenAPI 3.0 specification.
-
-When the API is running, you should be able to view the specification through ReDoc at <http://localhost:3000/api/v2/docs> (assuming you are running this microservice locally).
-
-The hosted CDOGS API can usually be found at <https://cdogs.nrs.gov.bc.ca/api/v2/docs>.
-
-For more details on using CDOGS and its underlying Carbone library, take a look at the [Usage guide](/app/USAGE.md).
 
 ## Environment Variables
 
