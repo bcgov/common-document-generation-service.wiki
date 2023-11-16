@@ -1,8 +1,8 @@
 #### Table of Contents
 
 - [Home](Home)
-- [User Guide](User-Guide)
-- Hosted service
+- [Quick Start](Quick-Start)
+- [Hosted service](Hosted-Service)
 - [Deployment Guide](Deployment-Guide)
 - [Architecture](Architecture)
 - [Product Roadmap](Product-Roadmap)
