@@ -17,6 +17,6 @@ Below is a rough outline of the features that we are targeting for CDOGS.
 * [x] Switch to winston logging system
 * [x] Improve error response behaviors and 422s
 
-## Ongoing Support
+## v2.6.0 - TBD
 
-* [ ] TBD
+* [ ] ???
