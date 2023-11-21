@@ -4,9 +4,9 @@ For a full list of customizable options, please refer to the [environment variab
 
 ## Privacy
 
-Our hosted service caches templates and generated documents. If you want to disable caching or don't want to cache on servers outside your control, you can host your own instance instead.
+CDOGS can cache user templates in order to optimize network traffic. Caching behaviour can be configured via the [Carbone environment variables](https://github.com/bcgov/common-document-generation-service/blob/master/app/README.md#environment-variables). While there is no explicit variable to explicitly toggle caching support, you may point the cache directory to `/dev/null` to drop any template caching requests. 
 
-Caching behaviour is controlled by the [Carbone environment variables](https://github.com/bcgov/common-document-generation-service/blob/master/app/README.md#environment-variables). There isn't an explicit variable that directly enables/disables caching, but you can always set the cache directory to `/dev/null`.
+Once a template has been cached, anyone with the provided SHA256 hash can download it. If you need to cache your template and have concerns about cached template access, we encourage you to consider hosting your own instance instead of leveraging the hosted service.
 
 ## Security
 
