@@ -7,11 +7,10 @@ The [Common Document Generation Service](https://cdogs.api.gov.bc.ca/) is an API
 - [Quick Start](Quick-Start)
 	- A quick how-to on using CDOGS
 - [Hosted service](Hosted-Service)
-	- Onboarding onto the hosted service
+	- Onboarding
+	- Limitations of our hosted service
 - [Deployment Guide](Deployment-Guide)
 	- Customize your own CDOGS install to suit your needs
-- [Hosted vs. self-hosted](Hosted-vs-Self-hosted)
-	- Should I use the hosted service, or run my own instance of CDOGS?
 - [Architecture](Architecture)
 	- A technical overview of CDOGS
 - [Product Roadmap](Product-Roadmap)
