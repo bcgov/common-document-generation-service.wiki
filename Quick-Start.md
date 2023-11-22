@@ -51,7 +51,7 @@ Frequently-used templates can be uploaded ahead of time. This avoids the need to
 
 To upload templates, call [`POST /template`](https://cdogs.api.gov.bc.ca/api/v2/docs#tag/Template/operation/uploadTemplate) with the template as a `base64`, `binary`, or `hex` string. 
 
-The response header will contain a `X-Template-Hash` string; this is the UUID that identifies the uploaded template.
+The response header will contain a `X-Template-Hash` SHA256 hash; this is the UUID that identifies the uploaded template.
 
 To use that template, call [`POST /template/{uuid}/render`](https://cdogs.api.gov.bc.ca/api/v2/docs#tag/Template/operation/renderReportFromTemplate) with your `data` and `options` as a JSON body. 
 
