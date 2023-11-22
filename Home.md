@@ -1,6 +1,6 @@
 ## Common Document Generation Service (CDOGS)
 
-The [Common Document Generation Service](https://cdogs.nrs.gov.bc.ca/) is an API for merging JSON data into xml-based templates powered by [carbone.io](https://carbone.io/).
+The [Common Document Generation Service](https://cdogs.api.gov.bc.ca/) is an API for merging JSON data into XML-based templates powered by [carbone.io](https://carbone.io/).
 
 ### Resources
 
