@@ -10,11 +10,11 @@ Once a template has been cached, anyone with the provided SHA256 hash can downlo
 
 ## Security
 
-The hosted service requires authentication with the [BC Government Pathfinder SSO service](https://github.com/bcgov/sso-keycloak/wiki). 
+Requests to the hosted service must be authenticated via a JWT issued by a specific Keycloak realm integrated with the [BC Government API Gateway](https://api.gov.bc.ca/). Please see the [quick start](Quick-Start#Authentication) for more details on authentication.
 
 If you wish to authenticate with another Keycloak server or realm (or disable it entirely), this can be done by customizing the [Keycloak environment variables](https://github.com/bcgov/common-document-generation-service/blob/master/app/README.md#keycloak-variables) in your own install.
 
-Unauthenticated mode is meant to be run in a already-secured network environment.
+Unauthenticated mode is meant to be run in a already-secured network environment with the appropriate firewalls and network policies in place.
 
 ## Resource use
 

@@ -2,6 +2,8 @@
 
 A demo app with sample templates is available [here](https://dgrsc-prod-master.apps.silver.devops.gov.bc.ca/).
 
+## A quick example
+
 To create a document from a template, call [`POST /template/render`](https://cdogs.api.gov.bc.ca/api/v2/docs#tag/Template/operation/uploadTemplateAndRenderReport) with your `data`, `options` and `template` as a JSON body:
 ``` json
 {
@@ -32,7 +34,16 @@ Hello {d.firstName} {d.lastName}!
 Hello Jane Smith!
 ```
 
- All CDOGS API calls require a valid JWT via the `Authorization` header (i.e. `Authorization: Bearer {JWT}`), which can be obtained by authenticating with the Keycloak server you've setup CDOGS with.
+### Authentication
+
+All CDOGS API calls require a valid JWT via the `Authorization` header (i.e. `Authorization: Bearer {JWT}`). 
+
+JWTs can be be obtained by passing your client credentials to the Keycloak server you've setup CDOGS with, specifically to the [token endpoint](https://www.keycloak.org/docs/latest/securing_apps/#token-endpoint). They expire after 5 minutes.
+
+For our hosted service, the token endpoint is https://loginproxy.gov.bc.ca/auth/realms/comsvcauth/protocol/openid-connect/token.
+
+[See here](https://github.com/bcgov/common-document-generation-service/blob/master/examples/01-authenticated.sh) for an example with authentication.
+
 
 ## Pre-uploading templates
 
