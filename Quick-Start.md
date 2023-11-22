@@ -72,10 +72,11 @@ An additional property, `formatters`, is available if you want to dynamically ma
 }
 ```
 
-`formatters` is a serialized list of functions to apply to the data. See [TeleJSON](https://www.npmjs.com/package/telejson) for more details.
+`formatters` is a serialized list of functions to apply to the data. See [TeleJSON](https://www.npmjs.com/package/telejson) for more details on serialization.
 
 For more details on formatters, see the [Carbone documentation on formatters](https://carbone.io/documentation.html#formatters).
 
+**Note:** the hosted service has [limitations on how long it stores pre-uploaded templates](Hosted-Service#Template-caching).
 ## Creating templates
 
 CDOGS uses the community version of [Carbone](https://carbone.io) to generate documents from templates. 

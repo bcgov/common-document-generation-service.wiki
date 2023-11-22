@@ -11,6 +11,12 @@ Although the hosted service is sufficient for most needs, hosting your own custo
 
 For a full list of customizable options, please refer to the [environment variables](https://github.com/bcgov/common-document-generation-service/blob/master/app/README.md#environment-variables).
 
+### Template caching
+
+Due to storage limits, the hosted service will delete [pre-uploaded templates](Quick-Start#Pre-uploading-templates) whenever space is needed. 
+
+There are no guarantees on how long templates are stored, so we recommend [checking whether the template is still available](https://cdogs.api.gov.bc.ca/api/v2/docs#tag/Template/operation/getTemplate) before rendering your document.
+
 ### Privacy
 
 CDOGS can cache user templates in order to optimize network traffic. Caching behaviour can be configured via the [Carbone environment variables](https://github.com/bcgov/common-document-generation-service/blob/master/app/README.md#environment-variables). While there is no explicit variable to explicitly toggle caching support, you may point the cache directory to `/dev/null` to drop any template caching requests. 
@@ -28,5 +34,7 @@ Unauthenticated mode is meant to be run in a already-secured network environment
 ### Resource use
 
 While our hosted service is configured to run 2 replicas of CDOGS at any given time, document generation within each of them is single-threaded. 
+
+PDFs that take longer than 60 seconds to generate will timeout.
 
 If you are generating very large documents, we kindly ask that you host your own instance so that our hosted service is available for all users.
