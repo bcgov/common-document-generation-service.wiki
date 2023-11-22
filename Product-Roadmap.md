@@ -17,6 +17,9 @@ Below is a rough outline of the features that we are targeting for CDOGS.
 * [x] Switch to winston logging system
 * [x] Improve error response behaviors and 422s
 
-## v2.6.0 - TBD
+## v2.4.2 - Operational fixes
 
-* [ ] ???
+* [x] Helm and GitHub Actions-based CI/CD pipeline
+* [x] Documentation updates
+* [x] Removed V1 and report caching features
+* [x] Upgrade to NodeJS v20
