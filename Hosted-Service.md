@@ -13,13 +13,15 @@ For a full list of customizable options, please refer to the [environment variab
 
 ### Template caching
 
-Due to storage limits, the hosted service will delete [pre-uploaded templates](Quick-Start#Pre-uploading-templates) whenever space is needed. 
-
-There are no guarantees on how long templates are stored, so we recommend [checking whether the template is still available](https://cdogs.api.gov.bc.ca/api/v2/docs#tag/Template/operation/getTemplate) before rendering your document.
+> [!NOTE]
+> ### Do not depend on the template cache!
+> Due to storage limits, the hosted service will delete [pre-uploaded templates](Quick-Start#Pre-uploading-templates) whenever space is needed. 
+>
+> There are no guarantees on how long templates are stored, so we recommend [checking whether the template is still available](https://cdogs.api.gov.bc.ca/api/v2/docs#tag/Template/operation/getTemplate) before rendering your document.
 
 ### Privacy
 
-CDOGS can cache user templates in order to optimize network traffic. Caching behaviour can be configured via the [Carbone environment variables](https://github.com/bcgov/common-document-generation-service/blob/master/app/README.md#environment-variables). While there is no explicit variable to explicitly toggle caching support, you may point the cache directory to `/dev/null` to drop any template caching requests. 
+Generated documents are not retained or stored on our server.CDOGS can cache the templates to optimize network traffic. Caching behaviour can be configured via the [Carbone environment variables](https://github.com/bcgov/common-document-generation-service/blob/master/app/README.md#environment-variables). While there is no explicit variable to explicitly toggle caching support, you may point the cache directory to `/dev/null` to drop any template caching requests. 
 
 Once a template has been cached, anyone with the provided SHA256 hash can download it. If you need to cache your template and have concerns about cached template access, we encourage you to consider hosting your own instance instead of leveraging the hosted service.
 
