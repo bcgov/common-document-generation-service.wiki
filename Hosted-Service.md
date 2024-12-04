@@ -17,7 +17,7 @@ For a full list of customizable options, please refer to the [environment variab
 > #### Do not depend on the template cache!
 > Due to storage limits, the hosted service will delete [pre-uploaded templates](Quick-Start#Pre-uploading-templates) whenever space is needed. 
 >
-> There are no guarantees on how long templates are stored, so we recommend [checking whether the template is still available](https://cdogs.api.gov.bc.ca/api/v2/docs#tag/Template/operation/getTemplate) before rendering your document.
+> There are no guarantees on how long templates are stored, so we recommend [checking whether the template is still available](https://cdogs.api.gov.bc.ca/api/v2/docs#tag/Template/operation/getTemplate) before rendering your document or [including the template in the body of each request](https://cdogs.api.gov.bc.ca/api/v2/docs#tag/Template/operation/uploadTemplateAndRenderReport).
 
 ### Privacy
 
