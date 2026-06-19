@@ -18,8 +18,9 @@ The [Common Document Generation Service](https://cdogs.api.gov.bc.ca/) is an API
 ### Contacts
 
 CDOGS is developed by the [Common Services Team](https://bcgov.github.io/common-service-showcase/).  
-Email: NR.CommonServiceShowcase@gov.bc.ca  
-Community help: [Rocket.Chat](https://chat.developer.gov.bc.ca/channel/nr-common-services-showcase)
+
+**Email:** NR.CommonServiceShowcase@gov.bc.ca  
+**Community help:** [MS Teams channel](https://teams.microsoft.com/l/channel/19%3A36c3b215337f401ea69793ec88b77b21%40thread.tacv2/CDOGS%20and%20CHES?groupId=bef8086f-20c7-43a4-bd07-29ce764e818c&tenantId=6fdb5200-3d0d-4a8a-b036-d3685e359adc)
 
 ***
 
