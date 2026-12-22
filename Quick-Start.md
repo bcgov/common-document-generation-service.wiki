@@ -53,17 +53,13 @@ To upload templates, call [`POST /template`](https://cdogs.api.gov.bc.ca/api/v2/
 
 The response header will contain a `X-Template-Hash` SHA256 hash; this is the UUID that identifies the uploaded template.
 
-To use that template, call [`POST /template/{uuid}/render`](https://cdogs.api.gov.bc.ca/api/v2/docs#tag/Template/operation/renderReportFromTemplate) with your `data` and `options` as a JSON body. 
+To use that template, call [`POST /template/{uuid}/render`](https://cdogs.api.gov.bc.ca/api/v2/docs#tag/Template/operation/renderReportFromTemplate) with your `data` and `options` as a JSON body:
 
-An additional property, `formatters`, is available if you want to dynamically manipulate your data:
 ```json
 {
   "data": {
     "firstName": "Jane",
     "lastName": "Smith",
-  },
-  "formatters": {
-    "{\"myFormatter\":\"_function_myFormatter|function(data) { return data.slice(1); }\",\"myOtherFormatter\":\"_function_myOtherFormatter|function(data) {return data.slice(2);}\"}"
   },
   "options": {
     "reportName": "{d.firstName}-{d.lastName}.txt",
@@ -72,11 +68,17 @@ An additional property, `formatters`, is available if you want to dynamically ma
 }
 ```
 
-`formatters` is a serialized list of functions to apply to the data. See [TeleJSON](https://www.npmjs.com/package/telejson) for more details on serialization.
+Carbone tags (such as `{d.firstname}`) can contain Carbone formatters, which can be used to apply changes to the referenced data field:
+
+```js
+{d.firstName:upperCase()} // "Jane" --> "JANE"
+```
 
 For more details on formatters, see the [Carbone documentation on formatters](https://carbone.io/documentation.html#formatters).
 
-**Note:** the hosted service has [limitations on how long it stores pre-uploaded templates](Hosted-Service#Template-caching).
+> [!NOTE]
+> The hosted service has [limitations on how long it stores pre-uploaded templates](Hosted-Service#Template-caching).
+
 ## Creating templates
 
 CDOGS uses the community version of [Carbone](https://carbone.io) to generate documents from templates. 
